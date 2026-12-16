@@ -1,5 +1,9 @@
 # Wanderly
 
-Responsive multi-page website: home, destinations with search and filters, detail page, plan a trip. Demo content.
+Responsive travel website (demo) in plain HTML, CSS and JavaScript.
 
-HTML, CSS, JavaScript (localStorage). Photos: Unsplash.
+- 23 pages: destinations with search, filters and sort, day-by-day details, packages, experiences, deals, budget planner, compare, booking, gallery and more
+- Saved places and demo bookings in localStorage
+- Desktop navigation, mobile menu and bottom bar
+
+Content lives in `js/data.js`. Photo sources: `images/CREDITS.md`.
